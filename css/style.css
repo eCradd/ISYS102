@@ -1,0 +1,85 @@
+/* Title + Link divs */
+* {
+    box-sizing: border-box;
+}
+
+
+#header {
+    width: 70%;
+    margin: 25px auto;
+    border: 2px solid black;
+}
+/* Title */
+.title {
+    background: rgb(0, 14, 206);
+    color: rgb(238, 255, 0);
+    padding: 20px;
+}
+/* Title Header */
+.title h1 {
+    margin:0;
+}
+/* Links */
+.link {
+    background:lightgray;
+    padding: 20px;
+}
+/* Link Spacer */
+.spacer {
+    display: inline-block;
+    width: 15px;
+}
+
+
+/* Homepage */
+#hp {
+    width: 70%;
+    margin: 25px auto;
+    border: 2px solid black;
+}
+/* Homepage Table */
+#hp table {
+    width: 100%;
+    margin: 10px auto;
+    text-align: center;
+
+}
+/* Homepage Table Data */
+.imgtd{
+    width:100px;
+    padding:5px;
+    box-sizing: border-box;
+}
+/* Homepage Table Images */
+.imgtd img{
+    width:100%;
+}
+
+
+/* About div */
+.aboutdiv{
+    width: 70%;
+    margin: 25px auto;
+    border: 2px solid black;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.aboutdiv h2{
+    text-align: center;
+    padding: 10px;
+}
+
+
+/* Item pages */
+.itemdiv{
+    width: 70%;
+    margin: 25px auto;
+    border: 2px solid black;
+    padding: 15px;
+}
+
+.itemimgdiv img{
+    width: 25%;
+    margin: 50px auto;
+}
